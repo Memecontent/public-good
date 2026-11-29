@@ -1,54 +1,56 @@
 # MemeContent — Meme Marketing Infrastructure
 
+<img src="assets/base.svg" alt="Base" width="32" height="32" />
+
 ---
 
 ## 1. Project Name and Description
 
 ### Short Version
-**MemeContent** — Solana’s viral meme marketing engine. AI-generated ads helping memecoins go viral and live longer.
+**MemeContent** — Base’s viral meme marketing engine. AI-generated ads helping memecoins go viral and live longer.
 
 ### TL;DR
-🧠 MemeContent is building the meme-marketing layer of Solana — an AI-powered platform that helps memecoins go viral, stay relevant, and expand their community growth.  
+🧠 MemeContent is building the meme-marketing layer of Base — an AI-powered platform that helps memecoins go viral, stay relevant, and expand their community growth.
 
 ---
 
 
 ### Long Version
-**MemeContent** is the meme-marketing infrastructure for the Solana ecosystem — an AI platform designed to boost meme project visibility, longevity, and user engagement...
+**MemeContent** is the meme-marketing infrastructure for the Base ecosystem — an AI platform designed to boost meme project visibility, longevity, and user engagement...
 
 **Core Components:**
-- **M-FilterApp:** AI-driven video and filter generator for meme marketing.  
-- **M-DegenHub:** Creator hub connecting meme projects, influencers, and marketers.  
+- **M-FilterApp:** AI-driven video and filter generator for meme marketing.
+- **M-DegenHub:** Creator hub connecting meme projects, influencers, and marketers.
 - **M-DAO:** Decentralized incubator supporting viral crypto projects through grants and collaborations.
-- **M-Producer:** Production and promotion of new memecoins, handling launch campaigns and marketing strategies.  
+- **M-Producer:** Production and promotion of new memecoins, handling launch campaigns and marketing strategies.
 
-**Mission:**  
-To empower creators, extend the lifespan of meme projects, and establish Solana as the home of the next generation of viral crypto culture..
+**Mission:**
+To empower creators, extend the lifespan of meme projects, and establish Base as the home of the next generation of viral crypto culture..
 
-**Why It Matters:**  
-90% of Solana memecoins lose traction within days due to the lack of marketing and creative content.
-MemeContent offers ready-to-use tools to keep projects alive longer, attract users, and strengthen Solana’s cultural influence in the Web3 ecosystem..
+**Why It Matters:**
+Creators and memecoin teams on Base need accessible, recurring creative content to sustain attention and community engagement.
+MemeContent offers ready-to-use tools to keep projects alive longer, attract users, and strengthen Base’s cultural influence in the Web3 ecosystem..
 
 **Learn More:**
-- Website: [https://memecontent.com](https://memecontent.com)  
-- API Docs: [API Overview](https://memecontent.com/api/docs/), [Health](https://memecontent.com/api/health), [Videos](https://memecontent.com/api/videos)  
+- Website: [https://memecontent.fun](https://memecontent.fun)
+- API Docs: [API Overview](https://memecontent.fun/docs), [Health](https://memecontent.fun/health), [Videos](https://memecontent.fun/api/videos)
 - Socials: [X (Twitter)](https://x.com/memecontent_com) • [TikTok](https://www.tiktok.com/@memecontent_com) • [Instagram](https://www.instagram.com/memecontent_com/) • [YouTube](https://www.youtube.com/@memecontent_com)
-- TechDoc: [GitHub Link](https://github.com/Memecontent/public-good/blob/a59f6db360590dd064845f869f55611074bb7d4f/MemeContent_TechDoc.md)  
-- Pitch: [Pitch PDF](https://github.com/Memecontent/public-good/blob/a59f6db360590dd064845f869f55611074bb7d4f/Pitch.pdf)
+- TechDoc: [Technical documentation](MemeContent_TechDoc.md)
+- Pitch: [Pitch PDF](Pitch.pdf)
 
 ---
 
 ### MEMCOT Token Utility
-- **Access to Premium Templates:** Unlock exclusive AI video templates.  
-- **Staking & Rewards:** Gain bonus renders and account upgrades.  
-- **Creator Incentives:** Earn MEMCOT for uploading popular templates.  
-- **Governance:** Vote on features, UI updates, and meme categories.  
+- **Access to Premium Templates:** Unlock exclusive AI video templates.
+- **Staking & Rewards:** Gain bonus renders and account upgrades.
+- **Creator Incentives:** Earn MEMCOT for uploading popular templates.
+- **Governance:** Vote on features, UI updates, and meme categories.
 - **Discounts & Partnerships:** Receive discounts on advertising integrations and partner services.
 
 ---
 
 ## 2. Token Name and Ticker
-- **Token Name:** MemeContent  
+- **Token Name:** MemeContent
 - **Ticker:** MEMCOT
 
 ---
@@ -81,7 +83,7 @@ Funds will cover development, AI scaling, creative production, and partnerships 
 ## 6. Performance Package Configuration
 
 | Allocation               |  %  |  Tokens                                           |
-|--------------------------|-----|---------------------------------------------------|            
+|--------------------------|-----|---------------------------------------------------|
 | ICO Allocation           | 10% |   10B                                             |
 | Liquidity                | 5%  |   5B                                              |
 | Performance Package      | 15% |   15B *(Unlocks based on performance milestones)* |
@@ -89,12 +91,12 @@ Funds will cover development, AI scaling, creative production, and partnerships 
 | Marketing + Partnerships | 20% |   20B                                             |
 | Team & Advisors          | 20% |   20B *(12-month cliff, 36-month linear vesting)* |
 
-**Total Supply:** 100,000,000,000 MEMCOT  
+**Total Supply:** 100,000,000,000 MEMCOT
 
 **Unlock Schedule:**
 
 Performance package unlocks progressively at 2x, 4x, 8x, 16x, and 32x the ICO price.
-> **Minimum Unlock Time:** 18 months post-ICO  
+> **Minimum Unlock Time:** 18 months post-ICO
 > **TWAP Rule:** 3-month average price confirmation required before unlock
 
 ---
@@ -102,11 +104,11 @@ Performance package unlocks progressively at 2x, 4x, 8x, 16x, and 32x the ICO pr
 ## 7. Intellectual Property
 All intellectual property will be transferred to MemeContent DAO post-launch, including:
 
-- Domain: [memecontent.com](https://memecontent.com)  
-- Backend & Source Code: Node.js, FFmpeg video rendering infrastructure  
-- UI/UX Design & Frontend: Figma + React  
-- Socials: @memecontentcom (X, Instagram, TikTok, YouTube)  
-- Trademark rights for “MemeContent”  
+- Domain: [memecontent.com](https://memecontent.com)
+- Backend & Source Code: Node.js, FFmpeg video rendering infrastructure
+- UI/UX Design & Frontend: Figma + React
+- Socials: @memecontentcom (X, Instagram, TikTok, YouTube)
+- Trademark rights for “MemeContent”
 - AI Templates & Video Libraries
 
 **DAO Governance Structure**
@@ -116,20 +118,20 @@ All intellectual property will be transferred to MemeContent DAO post-launch, in
 **Phase 2:** (after 12 months): Transition to full on-chain DAO governance via MEMCOT governance tokens.
 - Minimum quorum: 15%
 - Approval threshold: 60% votes “For”
-- DAO platform: Metadao
+- DAO platform: Planned EVM-compatible governance on Base; implementation pending
 - Treasury managed transparently through DAO smart contracts
 
 ---
 
 ## 8. Contact
 
-**Email:**  
+**Email:**
 - General Inquiries: hi@memecontent.com
 - Founder: founder@memecontent.com
 
-**Website:**  
-- Website: [memecontent.com](https://memecontent.com)
+**Website:**
+- Website: [memecontent.fun](https://memecontent.fun)
 ---
 
-**🧠 MemeContent** — Building the meme-marketing infrastructure for Solana..  
+**🧠 MemeContent** — Building the meme-marketing infrastructure for Base..
 Empowering creators, sustaining projects, and driving the viral culture of Web3..

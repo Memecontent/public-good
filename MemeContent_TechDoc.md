@@ -1,14 +1,18 @@
 MemeContent – Technical Documentation:
 
+<img src="assets/base.svg" alt="Base" width="32" height="32" />
+
+Live MVP: https://memecontent.fun. Target ecosystem: Base Mainnet (chain ID 8453). Video generation runs offchain; Base wallet authentication is a planned integration.
+
 1. Introduction
 
-MemeContent is a Web3-driven content generation platform built to empower memecoin projects on Solana.
-It provides automated tools for generating short-form viral ads (TikTok, Shorts, X, Instagram Reels) in under 15 seconds, allowing crypto projects to boost visibility and community growth instantly.
-Create viral ads for Solana memecoins in 15s. TikTok, X, Shorts. Built to meme. Got ideas or suggestions? Let’s chat → hi@memecontent.com
+MemeContent is a Web3-driven content generation platform built to empower memecoin projects on Base.
+It provides automated tools for generating short-form ads (TikTok, Shorts, X, Instagram Reels), allowing crypto projects to produce creative content for community campaigns. Render time depends on the template and server load.
+Create video ads for Base memecoins. TikTok, X, Shorts. Built to meme. Got ideas or suggestions? Let’s chat → hi@memecontent.com
 
 2. Problem Statement
 
-High Memecoin Turnover: Most memecoins on Solana survive only 3–5 days, leading to weak trust in the ecosystem.
+Sustaining Attention: Memecoin projects on Base need recurring creative content to support community engagement beyond their initial launch.
 Lack of Marketing Tools: Teams have no resources for producing viral ads quickly.
 Barriers for Non-Tech Founders: Many meme founders lack technical or design skills to create promotional content.
 MemeContent solves these problems by providing automated, template-based video generation for memecoin promotion.
@@ -20,9 +24,9 @@ Language: Node.js (Express.js)
 
 Core Service: FFmpeg video rendering engine wrapped in Node.js API
 Database: MongoDB (storing users, templates, jobs)
-Storage: DigitalOcean Spaces / AWS S3 for input & output video files
-Queue System: Redis-based job queue (BullMQ / RabbitMQ) for parallel rendering
-Authentication: Web3 wallet connect (Solana Phantom) + email fallback
+Storage: Railway persistent volume for input and output video files in the current MVP; an optional S3-compatible storage adapter is also available
+Queue System: In-process rendering queue with configurable concurrency; distributed workers are planned
+Authentication: Demo preview flow in the current MVP. Base-compatible EVM wallet authentication and email fallback are planned
 
 3.2 Frontend
 
@@ -148,17 +152,17 @@ Each video template comes with a JSON config:
 
 3.4 Infrastructure
 
-Hosting: DigitalOcean Droplet (Ubuntu 22.04)
+Hosting: Railway for the current grant demo, with MongoDB and a persistent media volume
 
 Containerization: Docker + docker-compose for backend, frontend, FFmpeg, DB
 
-CI/CD: GitHub Actions → auto-deploy to production
+CI/CD: GitHub Actions build and storage checks. Native Railway GitHub autodeploy requires repository access to be enabled
 
-Scalability: Horizontal scaling with multiple rendering workers
+Scalability: One rendering service in the current MVP; distributed rendering workers are planned
 
 4. Key Features
 
-Instant Video Generation – From idea to viral ad in <15 seconds.
+Template-Based Video Generation – Customize a video with a logo and slogans; render time depends on the source clip and server load.
 
 Custom Templates – Logos + 2 slogan text fields + optional sound.
 
@@ -166,19 +170,19 @@ Multi-Platform Support – Formats optimized for TikTok, X, Shorts, Instagram.
 
 Free-to-Use MVP – Lower entry barrier for memecoin founders.
 
-Email Notifications – Link delivered when render is complete.
+Planned Email Notifications – Delivery links after rendering.
 
 Future Utility Token (MCT) – Unlock premium templates, faster rendering.
 
-5. Public Good for Solana
+5. Public Good for Base
 
-Increases visibility of Solana ecosystem by flooding social platforms with memecoin ads.
+Increases visibility of Base ecosystem by flooding social platforms with memecoin ads.
 
-Helps projects live longer than 3–5 days, improving trust in Solana-based tokens.
+Supports ongoing campaigns for Base-based projects through reusable creative templates.
 
-Lowers entry barrier for new founders → growth in number of launches on Solana.
+Lowers entry barrier for new founders → growth in number of launches on Base.
 
-Encourages viral adoption: 10,000+ meme ads = 10,000+ Solana mentions daily.
+Planned impact measurements: completed videos, active creators, template usage and links to published campaigns about Base projects.
 
 6. Roadmap (6 months)
 
@@ -216,5 +220,5 @@ Community: Hackathons, meme contests, marketing to attract users
 
 9. Conclusion
 
-MemeContent is a viral growth engine for Solana memecoins.
-By solving the short lifespan problem of meme tokens and providing instant marketing tools, the project drives adoption, increases visibility, and boosts the Solana ecosystem worldwide.
+MemeContent is a viral growth engine for Base memecoins.
+By solving the short lifespan problem of meme tokens and providing instant marketing tools, the project drives adoption, increases visibility, and boosts the Base ecosystem worldwide.
