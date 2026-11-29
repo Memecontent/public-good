@@ -104,7 +104,7 @@ Performance package unlocks progressively at 2x, 4x, 8x, 16x, and 32x the ICO pr
 ## 7. Intellectual Property
 All intellectual property will be transferred to MemeContent DAO post-launch, including:
 
-- Domain: [memecontent.com](https://memecontent.com)
+- Domain: [memecontent.fun](https://memecontent.fun)
 - Backend & Source Code: Node.js, FFmpeg video rendering infrastructure
 - UI/UX Design & Frontend: Figma + React
 - Socials: @memecontentcom (X, Instagram, TikTok, YouTube)
