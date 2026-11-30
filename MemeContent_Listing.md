@@ -1,3 +1,5 @@
+> Historical planning document. For the current MVP and proposed Base creator pilot, read [BASE_PILOT.txt](BASE_PILOT.txt) and [the live demo](https://memecontent.fun/base/). Token, DAO, fundraising, staffing and older timeline statements below are historical concepts, not delivered features or verified grant evidence. Current contacts: [X](https://x.com/memecontent_fun), [Telegram](https://t.me/gipotezalabs), founder.memecontent.fun@gmail.com.
+
 # MemeContent — Meme Marketing Infrastructure
 
 <img src="assets/base.svg" alt="Base" width="32" height="32" />
@@ -34,7 +36,7 @@ MemeContent offers ready-to-use tools to keep projects alive longer, attract use
 **Learn More:**
 - Website: [https://memecontent.fun](https://memecontent.fun)
 - API Docs: [API Overview](https://memecontent.fun/docs), [Health](https://memecontent.fun/health), [Videos](https://memecontent.fun/api/videos)
-- Socials: [X (Twitter)](https://x.com/memecontent_com) • [TikTok](https://www.tiktok.com/@memecontent_com) • [Instagram](https://www.instagram.com/memecontent_com/) • [YouTube](https://www.youtube.com/@memecontent_com)
+- Socials: [X (Twitter)](https://x.com/memecontent_fun) • [TikTok](https://www.tiktok.com/@memecontent_com) • [Instagram](https://www.instagram.com/memecontent_com/) • [YouTube](https://www.youtube.com/@memecontent_com)
 - TechDoc: [Technical documentation](MemeContent_TechDoc.md)
 - Pitch: [Pitch PDF](Pitch.pdf)
 

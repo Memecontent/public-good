@@ -1,0 +1,77 @@
+MEMECONTENT FOR BASE
+Current project brief — 29 November 2026
+
+Make culture. Make it remixable.
+
+MemeContent is a working short-video studio for Base creators and communities.
+The opportunity: give community members a simple starting point for making
+their own content. A template becomes a community's own story through its
+logo, slogans and ideas. More people can participate in making culture.
+
+CURRENT, CHECKABLE PRODUCT
+
+Website: https://memecontent.fun/
+Base overview and rendered example: https://memecontent.fun/base/
+Studio: https://memecontent.fun/user/studio
+API documentation: https://memecontent.fun/docs/
+Template catalog: https://memecontent.fun/api/videos?limit=1
+Public resources: https://github.com/Memecontent/public-good
+
+The catalog contains 20 existing templates as checked on 29 November 2026.
+This is a template count, not a user, campaign, render or reach metric.
+Users can preview templates, upload a logo, enter slogans, choose sound,
+render with FFmpeg and download the output. Render time depends on the
+template and server load. Publishing to social platforms is manual.
+
+Base Mainnet (chain ID 8453) is the configured wallet network. Supported
+injected browser wallets and Coinbase Wallet can connect. The UI displays
+the provider's actual address and can request a network switch to Base.
+This is not a signed login; API requests are not wallet-authenticated.
+Rendering runs offchain. No transaction, token, DAO, staking, governance
+or onchain reward system is implemented by the current product.
+
+Application source is currently private. This public repository contains
+creative resources and documentation; it is not the application source.
+Historical templates may contain other ecosystem references.
+
+STAGE
+
+New project with a live MVP and an early social presence. User adoption,
+Base-specific reach, community partnerships and pilot results have not
+been independently established. The project's founder reports around
+200 X followers; followers are not views, customers or active creators.
+
+PROPOSED 90-DAY PILOT — TARGETS, NOT COMPLETED RESULTS
+
+1. Create: release 12 new Base-focused templates and publish 24 original
+   Base culture short videos with practical remix tutorials.
+2. Participate: recruit 10 Base communities and 30 individual creators;
+   run 3 open remix sessions; target 60 publicly published creator remixes.
+   No community partnership is confirmed by this proposal.
+3. Document: publish 12 weekly updates with template releases, original
+   posts, participant-approved remix links and observed results. Report
+   the date of each views snapshot. Separate original content, participant
+   remixes and the product demo to avoid double-counting.
+
+These are proposed goals, subject to founder confirmation of capacity.
+They are not guarantees of reach, participation, token demand or trading
+activity. This document does not claim a grant award or Base endorsement.
+
+WHY BASE BENEFITS
+
+Reusable creative resources can help smaller Base communities participate
+in telling their own stories, without needing a professional video editor.
+Templates, tutorials and opt-in public examples can make a creator pilot
+useful beyond any single project's campaign. Success should be assessed
+through published work and repeat participation, not wallet connections
+alone or unsupported promises of virality.
+
+CONTACT
+
+X: https://x.com/memecontent_fun
+Telegram: https://t.me/gipotezalabs
+Email: founder.memecontent.fun@gmail.com
+
+The older listing, technical concept and pitch are historical planning
+materials. Their fundraising targets, token utility, DAO structures,
+staffing and timelines are not delivered features or pilot commitments.

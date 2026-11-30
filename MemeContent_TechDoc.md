@@ -1,8 +1,10 @@
+> Historical planning document. For the current MVP and proposed Base creator pilot, read [BASE_PILOT.txt](BASE_PILOT.txt) and [the live demo](https://memecontent.fun/base/). Token, DAO, fundraising, staffing and older timeline statements below are historical concepts, not delivered features or verified grant evidence. Current contacts: [X](https://x.com/memecontent_fun), [Telegram](https://t.me/gipotezalabs), founder.memecontent.fun@gmail.com.
+
 MemeContent – Technical Documentation:
 
 <img src="assets/base.svg" alt="Base" width="32" height="32" />
 
-Live MVP: https://memecontent.fun. Target ecosystem: Base Mainnet (chain ID 8453). Video generation runs offchain; Base wallet authentication is a planned integration.
+Live MVP: https://memecontent.fun. Target ecosystem: Base Mainnet (chain ID 8453). Video generation runs offchain. The frontend now connects supported browser wallets and Coinbase Wallet on Base Mainnet and displays the connected address. Signed authentication is not implemented.
 
 1. Introduction
 
@@ -26,7 +28,7 @@ Core Service: FFmpeg video rendering engine wrapped in Node.js API
 Database: MongoDB (storing users, templates, jobs)
 Storage: Railway persistent volume for input and output video files in the current MVP; an optional S3-compatible storage adapter is also available
 Queue System: In-process rendering queue with configurable concurrency; distributed workers are planned
-Authentication: Demo preview flow in the current MVP. Base-compatible EVM wallet authentication and email fallback are planned
+Authentication: Base-compatible wallet connection is implemented in the frontend. A connected address is not a signed login; API requests are not wallet-authenticated.
 
 3.2 Frontend
 
@@ -176,7 +178,7 @@ Future Utility Token (MCT) – Unlock premium templates, faster rendering.
 
 5. Public Good for Base
 
-Increases visibility of Base ecosystem by flooding social platforms with memecoin ads.
+Proposed impact: support Base community storytelling through reusable creative templates and creator participation. Measured adoption has not yet been established.
 
 Supports ongoing campaigns for Base-based projects through reusable creative templates.
 
